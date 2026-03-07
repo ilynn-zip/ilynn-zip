@@ -1,4 +1,5 @@
 [![Ilynn](https://img.shields.io/badge/Ilynn-FFB84C.svg?style=for-the-badge)](https://ilynn-zip.github.io/)
+[![Time Balance](https://img.shields.io/badge/Time_Balance-7d92ab.svg?style=for-the-badge)](https://ilynn-zip.github.io/time-balance/)
 
 <table>
   <tr>
