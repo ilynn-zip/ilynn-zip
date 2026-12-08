@@ -1,7 +1,5 @@
 [![Ilynn](https://img.shields.io/badge/Ilynn-FFB84C.svg?style=for-the-badge)](https://ilynn-zip.github.io/)
-[![Time Balance](https://img.shields.io/badge/Time_Balance-7d92ab.svg?style=for-the-badge)](https://ilynn-zip.github.io/time-balance/)
-[![Wishlist](https://img.shields.io/badge/Wishlist-D7B9D0.svg?style=for-the-badge)](https://ilynn-zip.github.io/wishlist/)
-[![Time Tracker](https://img.shields.io/badge/Time_Tracker-E5A772.svg?style=for-the-badge)](https://ilynn-zip.github.io/time-tracker/)
+[![All links](https://img.shields.io/badge/All_links-D7B9D0.svg?style=for-the-badge)](https://ilynn-zip.github.io/links/)
 
 <table>
   <tr>
